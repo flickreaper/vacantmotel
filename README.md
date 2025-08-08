@@ -1,0 +1,2 @@
+# vacantmotel
+just ma neocities
